@@ -1,0 +1,119 @@
+
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background: #f2f2f2;
+}
+
+
+.login-wrapper {
+  border-radius: 3px;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #c5d0f4, #7986cb, #5c6bc0);
+  padding: 20px;
+}
+
+/* Card container */
+.login-container {
+  background: #ffffff;
+  padding: 40px 35px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* Header */
+.login-header h2 {
+  margin-bottom: 5px;
+  color: #5678d4;
+  font-size: 34px;
+  font-weight: 600;
+}
+
+.login-header p {
+  color: #3272c2;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+/* Form */
+.login-form {
+  display: flex;
+  flex-direction: column; /* always vertical */
+  gap: 20px; /* space between fields */
+}
+
+.login-form .form-group {
+  display: flex;
+  flex-direction: column; /* enforce vertical stacking */
+  gap: 8px; /* space between label and input */
+  width: 100%;
+}
+
+/* Inputs */
+.login-form input {
+  width: 100%; /* always full width */
+  padding: 12px 15px;
+  border: 1px solid #dfe6e9;
+  border-radius: 10px;
+  font-size: 15px;
+  transition: all 0.3s;
+}
+
+.login-form input:focus {
+  border-color: #6c5ce7;
+  box-shadow: 0 0 8px rgba(108, 92, 231, 0.3);
+  outline: none;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #4267f0;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.login-btn:hover {
+  background: #5279f0;
+}
+
+/* Error message */
+.error {
+  color: #e74c3c;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+/* Footer */
+.login-footer {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #636e72;
+}
+
+.login-footer a {
+  color: #3871d3;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-footer a:hover {
+  text-decoration: underline;
+}
